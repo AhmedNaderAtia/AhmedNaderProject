@@ -1,84 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Finder | Contractors - Homepage</title>
-  <link rel="icon" href="Finder-removebg-preview.png" >
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finder | Contractor - Homepage</title>
 </head>
+    <link rel="stylesheet" href="libs/font-awesome/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">  
 <body>
+  
+    <header class="nav-bar">
+        <div class="menu-btn">
+        <button class="menu-btn" ><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div class="side-menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</div>
 
-<nav>
-  <div class="logo">
-    <a href="#"><img src="Finder.png" alt="finderLogo" /></a>
-    <a href="#">Finder</a>
-  </div>
-
-  <ul class="links">
-    <li><a href="#">Home <i class="fas fa-chevron-down"></i></a></li>
-    <li><a href="#">Listings <i class="fas fa-chevron-down"></i></a></li>
-    <li><a href="#">Account <i class="fas fa-chevron-down"></i></a></li>
-    <li><a href="#">Page <i class="fas fa-chevron-down"></i></a></li>
-    <li><a href="#">Docs</a></li>
-    <li><a href="#">Components</a></li>
-  </ul>
-
-  <div class="actions">
-    <a href="#"><i class="fa-regular fa-sun"></i></a>
-    <a href="#"><i class="fa-regular fa-user"></i></a>
-    <a href="#" class="join"><i class="fa-solid fa-plus"></i><span>Join Pro Network</span></a>
-  </div>
-</nav>
-
-<header>
-  <section class="imgs">
-    <div class="leftImg">
-      <img src="become-pro-cta.jpg" alt="pro" class="imgOne" />
+        <div class="logo">
+        <div class="logo-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="35" height="34"><path d="M34.5 16.894v10.731c0 3.506-2.869 6.375-6.375 6.375H17.5h-.85C7.725 33.575.5 26.138.5 17c0-9.35 7.65-17 17-17s17 7.544 17 16.894z" fill="currentColor"></path><g fill-rule="evenodd"><path d="M17.5 13.258c-3.101 0-5.655 2.554-5.655 5.655s2.554 5.655 5.655 5.655 5.655-2.554 5.655-5.655-2.554-5.655-5.655-5.655zm-9.433 5.655c0-5.187 4.246-9.433 9.433-9.433s9.433 4.246 9.433 9.433a9.36 9.36 0 0 1-1.569 5.192l2.397 2.397a1.89 1.89 0 0 1 0 2.671 1.89 1.89 0 0 1-2.671 0l-2.397-2.397a9.36 9.36 0 0 1-5.192 1.569c-5.187 0-9.433-4.246-9.433-9.433z" fill="#000" fill-opacity=".05"></path><g fill="#fff"><path d="M17.394 10.153c-3.723 0-6.741 3.018-6.741 6.741s3.018 6.741 6.741 6.741 6.741-3.018 6.741-6.741-3.018-6.741-6.741-6.741zM7.347 16.894A10.05 10.05 0 0 1 17.394 6.847 10.05 10.05 0 0 1 27.44 16.894 10.05 10.05 0 0 1 17.394 26.94 10.05 10.05 0 0 1 7.347 16.894z"></path><path d="M23.025 22.525c.645-.645 1.692-.645 2.337 0l3.188 3.188c.645.645.645 1.692 0 2.337s-1.692.645-2.337 0l-3.187-3.187c-.645-.646-.645-1.692 0-2.337z"></path></g></g><path d="M23.662 14.663c2.112 0 3.825-1.713 3.825-3.825s-1.713-3.825-3.825-3.825-3.825 1.713-3.825 3.825 1.713 3.825 3.825 3.825z" fill="#fff"></path><path fill-rule="evenodd" d="M23.663 8.429a2.41 2.41 0 0 0-2.408 2.408 2.41 2.41 0 0 0 2.408 2.408 2.41 2.41 0 0 0 2.408-2.408 2.41 2.41 0 0 0-2.408-2.408zm-5.242 2.408c0-2.895 2.347-5.242 5.242-5.242s5.242 2.347 5.242 5.242-2.347 5.242-5.242 5.242-5.242-2.347-5.242-5.242z" fill="currentColor"></path></svg> 
+        </div>
+          <div class="logo-name">Finder</div>
     </div>
-
-    <div class="explore">
-      <h2>Explore top-rated <br /> certified pros nearby</h2>
-
-      <div class="box">
-        <div class="searchBox">
-          <div class="serviceInput">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <input type="text" placeholder="What service do you need?" />
-          </div>
-          <div class="zipInput">
-            <i class="fa-solid fa-location-dot"></i>
-            <input type="text" placeholder="Zip code" />
-          </div>
-          <button>Search</button>
+     <div class="menu">
+        <ul class="nav-links">
+                <li><a href="#">Home <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Listings <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Account <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Pages <i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#">Docs</a></li>
+                <li><a href="#">Components</a></li>
+            </ul>
+     </div>
+    <div class="nav-bar-icons">
+                <button class="toggle-theme-btn" id="themeToggle">
+                  <i class="fa-regular fa-sun"></i>
+               </button>
+                <a href="#" class="user-icon"><i class="far fa-user"></i></a>
+                <button class="join-btn">+ Join Pro Network</button>
+    </div>
+    </header>
+    <section class="theMain">
+    <div class="container1">
+        <div class="container1-left">
+            <img src="become-pro-cta.jpg" alt="Carpenter at work">
         </div>
 
-        <div class="fiveLinks">
-          <a href="#">Handyperson</a>
-          <a href="#">Electrician</a>
-          <a href="#">Plumbing</a>
-          <a href="#">Landscaping</a>
-          <a href="#">Roofing</a>
+        <div class="container1-center">
+            <h1>Explore top-rated certified pros nearby</h1>
+            <form class="search-form">
+                <div class="input-group">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="What service do you need?">
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Zip code">
+                </div>
+                <div class="btn-search">
+                <button type="submit" >Search</button></div>
+            </form>
+            <div class="container1-buttons">
+                <button class="btn-category">Electrician</button>
+                <button class="btn-category">Plumbing</button>
+                <button class="btn-category">Handyperson</button>
+                <button class="btn-category">Landscaping</button>
+                <button class="btn-category">Roofing</button>
+            </div>
         </div>
-      </div>
+        
+        <div class="container1-right"> <img src="left img.png" alt="Bricklayer at work">
+        </div>
     </div>
-
-    <div class="rightImg">
-      <img src="Screenshot 2025-07-26 022027.png" alt="hero" />
-    </div>
-  </section>
+    
+    </section>
+   
 </header>
+
 <div class="customize">
-  <a href="#" class="sett"><span>customize</span><i class="fa-solid fa-gear"></i></a>
-  <div> <a href="#" class="scrollLink" onclick="scrollToTop()">Top <i class="fa-solid fa-arrow-right"></i></a></div>
+            <button class="sett">
+                CUSTOMIZE
+                <i class="fa-solid fa-gear"></i>
+            </button>
+            <aside class="customizer" aria-label="Customize theme panel">
+                <div class="header">Customize theme <button id="close">×</button></div>
+                <section>
+                    <h2>Colors</h2>
+                    <label for="color-primary">
+                        Primary
+                        <input type="color" id="color-primary" name="color-primary" value="#d85151" aria-describedby="primary-hex" />
+                        <input type="text" id="primary-hex" readonly value="#d85151" aria-label="Primary color hex code" />
+                    </label>
+
+                    <label for="color-success">
+                        Success
+                        <input type="color" id="color-success" name="color-success" value="#33b361" aria-describedby="success-hex" />
+                        <input type="text" id="success-hex" readonly value="#33b361" aria-label="Success color hex code" />
+                    </label>
+
+                    <label for="color-warning">
+                        Warning
+                        <input type="color" id="color-warning" name="color-warning" value="#fc9231" aria-describedby="warning-hex" />
+                        <input type="text" id="warning-hex" readonly value="#fc9231" aria-label="Warning color hex code" />
+                    </label>
+
+                    <label for="color-danger">
+                        Danger
+                        <input type="color" id="color-danger" name="color-danger" value="#f03d3d" aria-describedby="danger-hex" />
+                        <input type="text" id="danger-hex" readonly value="#f03d3d" aria-label="Danger color hex code" />
+                    </label>
+
+                    <label for="color-info">
+                        Info
+                        <input type="color" id="color-info" name="color-info" value="#3d7a81" aria-describedby="info-hex" />
+                        <input type="text" id="info-hex" readonly value="#3d7a81" aria-label="Info color hex code" />
+                    </label>
+                </section>
+            </aside>
+        </div>
+
+<div class="scrollLink">
+  <a href="#" onclick="scrollToTop()">
+    Top <i class="fa-solid fa-arrow-right"></i>
+  </a>
 </div>
 
 
 <section class="tweleveIcons">
   <div class="browseHeader">
-    <h1>Browse pros in your area</h1>
+    <h2>Browse pros in your area</h2>
     <a href="#" class="view">
       View All
       <i class="fa-solid fa-chevron-right"></i>
@@ -286,11 +341,11 @@
 </section>
 
 <section class="ExpertAdvice">
-  <div class="nearTop">
+  <div class="nearTop2">
     
 
-    <div class="rightContent">
-      <div class="headerRow">
+    <div class="rightContent2">
+      <div class="headerRow2">
         <h1> Expert advice</h1>
         <a href="#" class="view">
           View All
@@ -298,23 +353,23 @@
         </a>
       </div>
 
-      <div class="linkGrid">
-        <a href="#" class="exlinkBox">
+      <div class="linkGrid2">
+        <a href="#" class="exlinkBox2">
           <img src="p01.jpg" alt="Icon 1" />
-          <span class="linkText">Dashboard</span>
+          <span class="linkText2">Dashboard</span>
           
         </a>
-        <a href="#" class="exlinkBox">
+        <a href="#" class="exlinkBox2">
           <img src="p02.jpg" alt="Icon 2" />
-          <span class="linkText">My Tasks</span>
+          <span class="linkText2">My Tasks</span>
         </a>
-        <a href="#" class="exlinkBox">
+        <a href="#" class="exlinkBox2">
           <img src="p03.jpg" />
-          <span class="linkText">Projects</span>
+          <span class="linkText2">Projects</span>
         </a>
-        <a href="#" class="exlinkBox">
+        <a href="#" class="exlinkBox2">
           <img src="p04.jpg" alt="Icon 4" />
-          <span class="linkText">Network</span>
+          <span class="linkText2">Network</span>
         </a>
       </div>
     </div>
@@ -494,7 +549,12 @@
       </div>
     </div>
   </footer>
-
-
+  <script src="Js/script.js"></script>
       </body>
 </html>
+
+
+   
+ 
+   
+  
